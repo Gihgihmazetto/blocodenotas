@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Bloco de Notas (localStorage vs sessionStorage)</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <header>
+      <h1>Bloco de Notas Avançado</h1>
+      <p class="sub">Escreva nos campos abaixo. O da esquerda é <strong>permanente</strong>; o da direita é <strong>apenas da sessão</strong>.</p>
+    </header>
+
+    <section class="grid">
+      <!-- Bloco 1: Permanente (localStorage) -->
+      <article class="card" id="card-permanente">
+        <header>
+          <div class="title">
+            <span>Anotação Permanente</span>
+            <span class="badge">localStorage</span>
+          </div>
+          <button class="btn secondary" id="limparlocal">Limpar</button>
+        </header>
+        <textarea id="talocal" placeholder="Digite aqui… (salva automaticamente e persiste após fechar o navegador)"></textarea>
+        <div class="footer">
+          <span><span id="countLocal">0</span> caracteres</span>
+        </div>
+      </article>
+
+      <!-- Bloco 2: Sessão (sessionStorage) -->
+      <article class="card" id="card-sessao">
+        <header>
+          <div class="title">
+            <span>Rascunho da Sessão</span>
+            <span class="badge">sessionStorage</span>
+          </div>
+          <button class="btn secondary" id="limparsessao">Limpar</button>
+        </header>
+        <textarea id="tasessao" placeholder="Digite aqui… (salva automaticamente, mas apaga ao fechar a aba)"></textarea>
+        <div class="footer">
+          <span><span id="countSessao">0</span> caracteres</span>
+        </div>
+      </article>
+    </section>
+
+    <p class="sub" style="margin-top:14px">
+      Dica: pressione <span class="kbd">Ctrl</span> + <span class="kbd">S</span> (ou <span class="kbd">Cmd</span> + <span class="kbd">S</span>) para forçar o salvamento imediato.
+    </p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

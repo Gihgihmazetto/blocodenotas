@@ -1,0 +1,131 @@
+:root{
+    --bg:#51b3b1; /* slate-900 */
+    --panel:#75dad5; /* gray-900 */
+    --muted:#94a3b8; /* slate-400 */
+    --text:#e5e7eb;  /* gray-200 */
+    --accent:#22d3ee; /* cyan-400 */
+    --border:#4a9ec2; /* gray-800 */
+  }
+  *{box-sizing:border-box}
+  body{
+    margin:0;
+    font-family:system-ui,-apple-system,Segoe UI,Roboto,Inter,Arial,sans-serif;
+    background:linear-gradient(120deg,#48ced8,#0ccaf4 35%,#23e2f7);
+    color:var(--text);
+    min-height:100vh;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:32px;
+  }
+  .container{
+    width:100%;
+    max-width:1100px;
+  }
+  header{
+    margin-bottom:20px;
+  }
+  h1{
+    margin:0 0 6px;
+    font-size:clamp(20px,2.5vw,28px);
+    letter-spacing:.2px;
+  }
+  p.sub{
+    margin:0;
+    color:var(--muted);
+    font-size:14px;
+  }
+  
+  .grid{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:18px;
+  }
+  @media (max-width: 880px){
+    .grid{ grid-template-columns:1fr; }
+  }
+  
+  .card{
+    background:rgba(17,24,39,.7);
+    border:1px solid var(--border);
+    border-radius:16px;
+    overflow:hidden;
+    box-shadow:0 10px 30px rgba(0,0,0,.35);
+    display:flex;
+    flex-direction:column;
+    min-height:360px;
+  }
+  .card header{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+    padding:14px 16px;
+    border-bottom:1px solid var(--border);
+    background:linear-gradient(180deg,rgba(34,211,238,.08),transparent);
+  }
+  .title{
+    font-weight:600;
+    display:flex;
+    gap:10px;
+    align-items:center;
+  }
+  .badge{
+    font-size:11px;
+    color:#0a0a0a;
+    background:var(--accent);
+    border-radius:999px;
+    padding:4px 8px;
+    font-weight:700;
+    letter-spacing:.3px;
+  }
+  textarea{
+    width:100%;
+    height:100%;
+    flex:1;
+    resize:vertical;
+    min-height:260px;
+    padding:16px;
+    border:0;
+    outline:none;
+    background:transparent;
+    color:var(--text);
+    font: 500 14px/1.45 ui-monospace, SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+    caret-color:var(--accent);
+  }
+  .footer{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+    padding:12px 14px;
+    border-top:1px solid var(--border);
+    color:var(--muted);
+    font-size:12px;
+  }
+  .btn{
+    appearance:none;
+    border:1px solid var(--border);
+    background:#0b1220;
+    color:var(--text);
+    padding:8px 12px;
+    border-radius:10px;
+    cursor:pointer;
+    font-weight:600;
+    transition:.15s transform,.15s opacity,.15s background;
+  }
+  .btn:hover{ transform:translateY(-1px); }
+  .btn:active{ transform:translateY(0); opacity:.9; }
+  .btn.secondary{
+    background:transparent;
+  }
+  .kbd{
+    font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    background:#0a1424;
+    border:1px solid var(--border);
+    padding:.1rem .35rem;
+    border-radius:6px;
+    color:var(--text);
+  }
+  
+  
